@@ -31,7 +31,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import org.dom4j.Element;
 import org.jivesoftware.database.DbConnectionManager;
 import org.jivesoftware.openfire.fastpath.util.TaskEngine;
-import org.jivesoftware.util.FastDateFormat;
+import org.apache.commons.lang3.time.FastDateFormat;
 import org.jivesoftware.util.JiveConstants;
 import org.jivesoftware.util.XMPPDateTimeFormat;
 import org.jivesoftware.xmpp.workgroup.interceptor.AgentInterceptorManager;

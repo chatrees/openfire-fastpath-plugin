@@ -33,7 +33,7 @@ import org.jivesoftware.openfire.fastpath.util.WorkgroupUtils;
 import org.jivesoftware.openfire.group.Group;
 import org.jivesoftware.openfire.group.GroupManager;
 import org.jivesoftware.openfire.group.GroupNotFoundException;
-import org.jivesoftware.util.FastDateFormat;
+import org.apache.commons.lang3.time.FastDateFormat;
 import org.jivesoftware.util.NotFoundException;
 import org.jivesoftware.xmpp.workgroup.dispatcher.Dispatcher;
 import org.jivesoftware.xmpp.workgroup.request.Request;

@@ -31,7 +31,7 @@ import org.dom4j.Document;
 import org.dom4j.DocumentHelper;
 import org.dom4j.Element;
 import org.jivesoftware.database.DbConnectionManager;
-import org.jivesoftware.util.FastDateFormat;
+import org.apache.commons.lang3.time.FastDateFormat;
 import org.jivesoftware.xmpp.workgroup.utils.ModelUtil;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
